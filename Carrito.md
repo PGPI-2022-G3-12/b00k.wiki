@@ -1,1 +1,1 @@
-Pass
+Visualizar los productos que se van a comprar, confirmar la compra y eliminar elementos o aumentar la cantidad de un elemento
