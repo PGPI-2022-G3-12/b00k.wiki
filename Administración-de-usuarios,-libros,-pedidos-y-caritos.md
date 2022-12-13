@@ -1,0 +1,1 @@
+La administración general del modelo está disponible en el endpoint /admin al que solo el administrador tiene accseso
