@@ -12,7 +12,7 @@
 
 6. [Producto](https://github.com/PGPI-2022-G3-12/b00k/wiki/Producto)
 
-7. [Administración de usuarios, libros, pedidos y caritos](https://github.com/PGPI-2022-G3-12/b00k/wiki/Administraci%C3%B3n-de-usuarios)
+7. [Administración de usuarios, libros, pedidos y caritos](https://github.com/PGPI-2022-G3-12/b00k/wiki/Administraci%C3%B3n-de-usuarios,-libros,-pedidos-y-caritos)
 
 8. [Seguimiento de pedidos](https://github.com/PGPI-2022-G3-12/b00k/wiki/Seguimiento-de-pedidos)
 
