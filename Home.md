@@ -4,7 +4,7 @@
 
 2. [Página de registro](https://github.com/PGPI-2022-G3-12/b00k/wiki/P%C3%A1gina-de-registro)
 
-3. Página de login
+3. [Página de login](https://github.com/PGPI-2022-G3-12/b00k/wiki/P%C3%A1gina-de-login)
 
 4. Carrito
 
