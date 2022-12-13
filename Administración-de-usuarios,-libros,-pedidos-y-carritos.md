@@ -9,4 +9,4 @@ La administración general del modelo está disponible en el endpoint /admin al 
 ### Producto libro
 ![libro](https://github.com/PGPI-2022-G3-12/b00k/blob/main/images/WhatsApp%20Image%202022-12-13%20at%2014.28.35.jpeg)
 ### Autor
-![autor](/b00k/blob/main/images/WhatsApp%20Image%202022-12-13%20at%2014.27.51.jpeg)
+![autor](https://github.com/PGPI-2022-G3-12/b00k/blob/main/images/WhatsApp%20Image%202022-12-13%20at%2014.27.51.jpeg)
