@@ -14,4 +14,6 @@
 
 7. [Administración de usuarios](https://github.com/PGPI-2022-G3-12/b00k/wiki/Administraci%C3%B3n-de-usuarios)
 
+8. [Seguimiento de pedidos](https://github.com/PGPI-2022-G3-12/b00k/wiki/Seguimiento-de-pedidos)
+
 
