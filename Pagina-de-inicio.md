@@ -5,3 +5,6 @@ Existe un barra de navegación desde la que se puede acceder a distintas categor
 ## 2. Boton de registro
 
 ## 3. Categorias
+
+## 4. Barra de búsqueda
+
