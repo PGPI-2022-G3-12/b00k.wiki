@@ -1,0 +1,1 @@
+Se le pedirá al cliente un nombre de usuario, su nombre, sus apellidos, su e-mail, una contraseña y su confirmación y una dirección postal de envío.
