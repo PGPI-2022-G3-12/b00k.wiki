@@ -1,13 +1,13 @@
 En esta página se muestra la información que el cliente puede necesitar cliente o como puede solicitarla
 
-![Imagen 1](https://ibb.co/YDWBz6C)
+[Imagen 1](https://ibb.co/YDWBz6C)
 
-![Imagen 2](https://ibb.co/0VGhgKJ)
+[Imagen 2](https://ibb.co/0VGhgKJ)
 
-![Imagen 3](https://ibb.co/r54Bm2j)
+[Imagen 3](https://ibb.co/r54Bm2j)
 
 [Imagen 4](https://ibb.co/YDWBz6C)
 
-![Imagen 5](https://ibb.co/9VgtvzB)
+[Imagen 5](https://ibb.co/9VgtvzB)
 
-![Imagen 6](https://ibb.co/zPpTkMs)
+[Imagen 6](https://ibb.co/zPpTkMs)
