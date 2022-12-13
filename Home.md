@@ -13,18 +13,58 @@ En el caso de que el usuario proporcione datos incorrectos se le señalará el c
 
 ![Registro](https://github.com/PGPI-2022-G3-12/b00k/blob/main/images/WhatsApp%20Image%202022-12-13%20at%2014.19.39.jpeg)
 
-3. [Página de login](https://github.com/PGPI-2022-G3-12/b00k/wiki/P%C3%A1gina-de-login)
+## 3. Página de login
 
-4. [Carrito](https://github.com/PGPI-2022-G3-12/b00k/wiki/Carrito)
+Se le pedirá al usuario su nombre de usuario y su contraseña, una vez iniciada la sesión se le redireccionará a la página de inicio
 
-5. [Catálogo](https://github.com/PGPI-2022-G3-12/b00k/wiki/Cat%C3%A1logo)
+![Inicio sesion](https://github.com/PGPI-2022-G3-12/b00k/blob/main/images/WhatsApp%20Image%202022-12-13%20at%2014.19.38.jpeg)
 
-6. [Producto](https://github.com/PGPI-2022-G3-12/b00k/wiki/Producto)
+## 4. Carrito
 
-7. [Administración de usuarios, libros, pedidos y carritos](https://github.com/PGPI-2022-G3-12/b00k/wiki/Administraci%C3%B3n-de-usuarios,-libros,-pedidos-y-carritos)
+Visualizar los productos que se van a comprar, confirmar la compra y eliminar elementos o aumentar la cantidad de un elemento
 
-8. [Seguimiento de pedidos](https://github.com/PGPI-2022-G3-12/b00k/wiki/Seguimiento-de-pedidos)
+![Cart](https://github.com/PGPI-2022-G3-12/b00k/blob/main/images/WhatsApp%20Image%202022-12-13%20at%2017.44.13.jpeg)
 
-9. [Información al cliente](https://github.com/PGPI-2022-G3-12/b00k/wiki/Informaci%C3%B3n-al-cliente)
+## 5. Catálogo
 
+El usuario puede seleccionar las categorías, visualizar los productos disponibles en la categoría seleccionada y puede seleccionar un producto concreto de los que hay visibles.
 
+En esta imagen se ve el resultado de una búsqueda
+![Ejemplo de búsqueda](https://github.com/PGPI-2022-G3-12/b00k/blob/main/images/WhatsApp%20Image%202022-12-13%20at%2014.12.19.jpeg)
+
+## 6. Producto
+
+Es esta página se puede visualizar los datos de un producto y si el usuario desea añadirlo a la cesta o no
+
+![Product](https://github.com/PGPI-2022-G3-12/b00k/blob/main/images/WhatsApp%20Image%202022-12-13%20at%2014.12.20.jpeg)
+
+## 7. Administración de usuarios, libros, pedidos y carritos
+
+La administración general del modelo está disponible en el endpoint /admin al que solo el administrador tiene accseso
+
+![Admin](https://github.com/PGPI-2022-G3-12/b00k/blob/main/images/WhatsApp%20Image%202022-12-13%20at%2014.31.10.jpeg)
+## Aquí se muestra la administración de las distintas categorías disponibles
+### Categoría
+![categoria](https://github.com/PGPI-2022-G3-12/b00k/blob/main/images/WhatsApp%20Image%202022-12-13%20at%2014.30.20.jpeg)
+### Editorial
+![publisher](https://github.com/PGPI-2022-G3-12/b00k/blob/main/images/WhatsApp%20Image%202022-12-13%20at%2014.29.49.jpeg)
+### Producto libro
+![libro](https://github.com/PGPI-2022-G3-12/b00k/blob/main/images/WhatsApp%20Image%202022-12-13%20at%2014.28.35.jpeg)
+### Autor
+![autor](https://github.com/PGPI-2022-G3-12/b00k/blob/main/images/WhatsApp%20Image%202022-12-13%20at%2014.27.51.jpeg)
+
+## 8. Seguimiento de pedidos
+
+##9. Información al cliente
+
+En esta página se muestra la información que el cliente puede necesitar cliente o como puede solicitarla
+### Datos de empresa
+![Imagen 2](https://github.com/PGPI-2022-G3-12/b00k/blob/main/images/WhatsApp%20Image%202022-12-13%20at%2013.32.36.jpeg)
+### Aviso de privacidad
+![Imagen 3](https://github.com/PGPI-2022-G3-12/b00k/blob/main/images/WhatsApp%20Image%202022-12-13%20at%2013.33.22.jpeg)
+### Terminos de condiciones y uso
+![Imagen 4](https://github.com/PGPI-2022-G3-12/b00k/blob/main/images/WhatsApp%20Image%202022-12-13%20at%2013.32.55(1).jpeg)
+### Política de envío gratuito
+![Imagen 5](https://github.com/PGPI-2022-G3-12/b00k/blob/main/images/WhatsApp%20Image%202022-12-13%20at%2013.33.40.jpeg)
+### Política de devolución
+![Imagen 6](https://github.com/PGPI-2022-G3-12/b00k/blob/main/images/WhatsApp%20Image%202022-12-13%20at%2013.33.53.jpeg)
