@@ -2,12 +2,12 @@ En esta página se muestra la información que el cliente puede necesitar client
 ### Terminos de condiciones y uso
 ![Imagen 1](https://i.ibb.co/wJLh9Tk/Whats-App-Image-2022-12-13-at-13-32-55-1.jpg)
 ### Datos de empresa
-![Imagen 2](https://i.ibb.co/8476Wb8/Whats-App-Image-2022-12-13-at-13-32-36.jpg)
+![Imagen 2](https://github.com/PGPI-2022-G3-12/b00k/blob/main/images/WhatsApp%20Image%202022-12-13%20at%2013.32.36.jpeg)
 ### Aviso de privacidad
-![Imagen 3](https://i.ibb.co/44Pb7Rq/Whats-App-Image-2022-12-13-at-13-33-22.jpg)
+![Imagen 3](https://github.com/PGPI-2022-G3-12/b00k/blob/main/images/WhatsApp%20Image%202022-12-13%20at%2013.33.22.jpeg)
 ### Terminos de condiciones y uso
-![Imagen 4](https://i.ibb.co/wJLh9Tk/Whats-App-Image-2022-12-13-at-13-32-55-1.jpg)
+![Imagen 4](https://github.com/PGPI-2022-G3-12/b00k/blob/main/images/WhatsApp%20Image%202022-12-13%20at%2013.32.55(1).jpeg)
 ### Política de envío gratuito
-![Imagen 5](https://i.ibb.co/Tb2LTpJ/Whats-App-Image-2022-12-13-at-13-33-40.jpg)
+![Imagen 5](https://github.com/PGPI-2022-G3-12/b00k/blob/main/images/WhatsApp%20Image%202022-12-13%20at%2013.33.40.jpeg)
 ### Política de devolución
-![Imagen 6](https://i.ibb.co/3S29J31/Whats-App-Image-2022-12-13-at-13-33-53.jpg)
+![Imagen 6](https://github.com/PGPI-2022-G3-12/b00k/blob/main/images/WhatsApp%20Image%202022-12-13%20at%2013.33.53.jpeg)
