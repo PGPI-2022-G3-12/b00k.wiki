@@ -1,1 +1,1 @@
-Pass
+El usuario puede seleccionar las categorías, visualizar los productos disponibles en la categoría seleccionada y puede seleccionar un producto concreto de los que hay visibles.
