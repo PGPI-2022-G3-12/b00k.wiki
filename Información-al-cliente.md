@@ -1,1 +1,1 @@
-Pass
+En esta página se muestra la información que el cliente puede necesitar cliente o como puede solicitarla
