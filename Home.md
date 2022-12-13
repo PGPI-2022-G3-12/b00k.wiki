@@ -16,4 +16,6 @@
 
 8. [Seguimiento de pedidos](https://github.com/PGPI-2022-G3-12/b00k/wiki/Seguimiento-de-pedidos)
 
+9. [Información al cliente](https://github.com/PGPI-2022-G3-12/b00k/wiki/Informaci%C3%B3n-al-cliente)
+
 
