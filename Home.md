@@ -1,12 +1,12 @@
 # Manual de usuario
 
-## Página de inicio
+1. [Página de inicio](https://github.com/PGPI-2022-G3-12/b00k/wiki/Pagina-de-inicio)
 
-## Página de registro
+2. Página de registro
 
-## Página de login
+3. Página de login
 
-## Carrito
+4. Carrito
 
 
 
