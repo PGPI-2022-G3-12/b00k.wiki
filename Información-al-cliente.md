@@ -1,5 +1,5 @@
 En esta página se muestra la información que el cliente puede necesitar cliente o como puede solicitarla
-
+### Terminos de condiciones y uso
 ![Imagen 1](https://i.ibb.co/wJLh9Tk/Whats-App-Image-2022-12-13-at-13-32-55-1.jpg)
 
 ![Imagen 2](https://i.ibb.co/8476Wb8/Whats-App-Image-2022-12-13-at-13-32-36.jpg)
