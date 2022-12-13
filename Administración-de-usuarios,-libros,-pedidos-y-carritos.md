@@ -1,12 +1,12 @@
 La administración general del modelo está disponible en el endpoint /admin al que solo el administrador tiene accseso
 
-![Admin](https://i.ibb.co/Rb1KmpF/Whats-App-Image-2022-12-13-at-14-31-10.jpg)
+![Admin](https://github.com/PGPI-2022-G3-12/b00k/blob/main/images/WhatsApp%20Image%202022-12-13%20at%2014.31.10.jpeg)
 ## Aquí se muestra la administración de las distintas categorías disponibles
 ### Categoría
-![categoria](https://i.ibb.co/rGQLtx0/Whats-App-Image-2022-12-13-at-14-30-20.jpg)
+![categoria](https://github.com/PGPI-2022-G3-12/b00k/blob/main/images/WhatsApp%20Image%202022-12-13%20at%2014.30.20.jpeg)
 ### Editorial
-![publisher](https://i.ibb.co/1bFCfbN/Whats-App-Image-2022-12-13-at-14-29-49.jpg)
+![publisher](https://github.com/PGPI-2022-G3-12/b00k/blob/main/images/WhatsApp%20Image%202022-12-13%20at%2014.29.49.jpeg)
 ### Producto libro
-![libro](https://i.ibb.co/WHknh8T/Whats-App-Image-2022-12-13-at-14-28-35.jpg)
+![libro](https://github.com/PGPI-2022-G3-12/b00k/blob/main/images/WhatsApp%20Image%202022-12-13%20at%2014.28.35.jpeg)
 ### Autor
-![autor](https://i.ibb.co/k0NfJw0/Whats-App-Image-2022-12-13-at-14-27-51.jpg)
+![autor](https://github.com/PGPI-2022-G3-12/b00k/blob/main/images/WhatsApp%20Image%202022-12-13%20at%2014.27.51.jpeg)
