@@ -2,12 +2,12 @@ En esta página se muestra la información que el cliente puede necesitar client
 
 ![Imagen 1](https://i.ibb.co/wJLh9Tk/Whats-App-Image-2022-12-13-at-13-32-55-1.jpg)
 
-[Imagen 2](https://ibb.co/0VGhgKJ)
-
-[Imagen 3](https://ibb.co/r54Bm2j)
-
-[Imagen 4](https://ibb.co/YDWBz6C)
-
-[Imagen 5](https://ibb.co/9VgtvzB)
-
-[Imagen 6](https://ibb.co/zPpTkMs)
+![Imagen 2](https://i.ibb.co/8476Wb8/Whats-App-Image-2022-12-13-at-13-32-36.jpg)
+### Aviso de privacidad
+![Imagen 3](https://i.ibb.co/44Pb7Rq/Whats-App-Image-2022-12-13-at-13-33-22.jpg)
+### Terminos de condiciones y uso
+[Imagen 4](https://i.ibb.co/wJLh9Tk/Whats-App-Image-2022-12-13-at-13-32-55-1.jpg)
+### Política de envío gratuito
+[Imagen 5](https://i.ibb.co/Tb2LTpJ/Whats-App-Image-2022-12-13-at-13-33-40.jpg)
+### Política de devolución
+[Imagen 6](https://i.ibb.co/3S29J31/Whats-App-Image-2022-12-13-at-13-33-53.jpg)
