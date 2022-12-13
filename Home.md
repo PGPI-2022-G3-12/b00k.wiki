@@ -8,5 +8,7 @@
 
 4. [Carrito](https://github.com/PGPI-2022-G3-12/b00k/wiki/Carrito)
 
+5. [Catálogo](https://github.com/PGPI-2022-G3-12/b00k/wiki/Cat%C3%A1logo)
+
 
 
