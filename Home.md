@@ -6,7 +6,7 @@
 
 3. [Página de login](https://github.com/PGPI-2022-G3-12/b00k/wiki/P%C3%A1gina-de-login)
 
-4. Carrito
+4. [Carrito](https://github.com/PGPI-2022-G3-12/b00k/wiki/Carrito)
 
 
 
