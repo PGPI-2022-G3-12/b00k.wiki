@@ -1,1 +1,2 @@
 Visualizar los productos que se van a comprar, confirmar la compra y eliminar elementos o aumentar la cantidad de un elemento
+![Cart](https://i.ibb.co/T1vQ4r1/Whats-App-Image-2022-12-13-at-17-44-13.jpg)
